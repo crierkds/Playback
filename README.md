@@ -22,7 +22,7 @@ Schermate reali di Playback 1.0 (build 161), con un catalogo esistente.
 
 ### Scheda singola
 
-![La scheda del film I dieci comandamenti, con copertina, informazioni e immagini](scheda.png)
+![La scheda di Moon Knight, con copertina, informazioni e immagini](scheda.png)
 
 ## Funzioni principali
 
