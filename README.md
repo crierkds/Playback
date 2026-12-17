@@ -23,11 +23,15 @@ Crea una scheda per ogni CD, vinile o album digitale. Aggiungi le tracce a mano 
 
 Nella scheda puoi consultare i dati tecnici dei file, mostrare l’artista accanto a ogni traccia e avviare l’ascolto. Nelle Impostazioni puoi attivare l’animazione del CD o del vinile e scegliere se continuare la riproduzione quando lasci la scheda.
 
+![La scheda Musica di Tiger Mask II con copertina, CD, dati audio e tracce in riproduzione](musica.png)
+
 ### Mini Player e barra dei menu
 
 - Apri il **Mini Player** dalla barra dei menu di macOS. Rimane in primo piano e puoi spostarlo trascinando la copertina.
 - Le 32 barre dell’equalizzatore seguono la musica. Fai clic o trascina sulle barre per spostarti nel brano.
 - Metti in pausa, cambia traccia o attiva la riproduzione casuale dalla barra dei menu. Con **⌘W** chiudi il Mini Player senza interrompere l’ascolto.
+
+<p align="center"><img src="mini-player.png" width="492" alt="Mini Player di Playback con Tiger Mask II in riproduzione, equalizzatore e comandi"></p>
 
 ## Schermate
 
