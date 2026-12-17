@@ -2,15 +2,32 @@
 
 # Playback
 
-**Il tuo catalogo di film, serie TV e videogiochi, sul Mac.**
+**Il tuo catalogo di film, serie TV, videogiochi e musica sul Mac.**
 
-Playback è un’applicazione nativa per macOS per organizzare una raccolta personale di titoli fisici e digitali. Il catalogo e le immagini restano sul tuo Mac.
+Sfoglia la tua raccolta per copertina, ritrova una scheda con i filtri e ascolta gli album mentre usi altre app. Playback è un’app nativa per macOS in italiano. Il catalogo e le immagini restano sul tuo Mac.
 
 ## Download
 
-Scarica il pacchetto dalla sezione [Releases](https://github.com/crierkds/Playback/releases).
+**[Scarica Playback 1.0 per Mac · build 247](https://github.com/crierkds/Playback/releases/download/v1.0.0-test.247/Playback-1.0-247-test.dmg)**  
+[Note di rilascio](https://github.com/crierkds/Playback/releases/tag/v1.0.0-test.247) · [Checksum SHA-256](https://github.com/crierkds/Playback/releases/download/v1.0.0-test.247/Playback-1.0-247-test.dmg.sha256) · [Tutte le versioni](https://github.com/crierkds/Playback/releases)
 
-**Questa release è una versione di prova con firma locale ad hoc, non notarizzata da Apple. macOS può impedirne l’apertura.**
+Richiede **macOS 14 Sonoma o successivo**. Un unico pacchetto per Mac Intel e Apple Silicon.
+
+> Versione di prova con firma locale ad hoc, non notarizzata da Apple. Prima di aggiornare, esporta una copia del catalogo. Se macOS blocca l’apertura, segui le [istruzioni per il primo avvio](#primo-avvio).
+
+## Novità della build 247
+
+### La tua musica, dai vinili ai file digitali
+
+Crea una scheda per ogni CD, vinile o album digitale. Aggiungi le tracce a mano oppure scegli **Importa album** e seleziona la cartella dei file MP3, M4A o MP4. Playback legge dai tag disponibili la copertina, i dati dell’album e l’ordine dei brani, anche per le raccolte su più dischi.
+
+Nella scheda puoi consultare i dati tecnici dei file, mostrare l’artista accanto a ogni traccia e avviare l’ascolto. Nelle Impostazioni puoi attivare l’animazione del CD o del vinile e scegliere se continuare la riproduzione quando lasci la scheda.
+
+### Mini Player e barra dei menu
+
+- Apri il **Mini Player** dalla barra dei menu di macOS. Rimane in primo piano e puoi spostarlo trascinando la copertina.
+- Le 32 barre dell’equalizzatore seguono la musica. Fai clic o trascina sulle barre per spostarti nel brano.
+- Metti in pausa, cambia traccia o attiva la riproduzione casuale dalla barra dei menu. Con **⌘W** chiudi il Mini Player senza interrompere l’ascolto.
 
 ## Schermate
 
@@ -24,9 +41,9 @@ Schermate reali di Playback 1.0 (build 161), con un catalogo esistente.
 
 ![La scheda di Moon Knight, con copertina, informazioni e immagini](scheda.png)
 
-## Funzioni principali
+## Il catalogo
 
-- Schede per film, serie TV e videogiochi, con copertine e immagini.
+- Schede per film, serie TV, videogiochi e musica.
 - Vista Copertine e Scheda singola, con navigazione da tastiera.
 - Ricerca, filtri per saga, selezione di più tipologie e stati di visione.
 - Ordinamento per titolo, anno o data di uscita.
@@ -36,15 +53,7 @@ Schermate reali di Playback 1.0 (build 161), con un catalogo esistente.
 - Esportazione e importazione del catalogo in archivi `.playback`.
 - Tema chiaro, scuro o automatico.
 
-## Requisiti
-
-- macOS 14 Sonoma o successivo.
-- Mac Intel oppure Apple Silicon: un unico pacchetto per entrambe le architetture.
-- Interfaccia in italiano.
-
-## Installazione
-
-### Primo avvio
+## Primo avvio
 
 Playback non è firmata con un certificato Developer ID e non è notarizzata da Apple. Al primo avvio macOS può bloccarla.
 
@@ -55,18 +64,16 @@ Playback non è firmata con un certificato Developer ID e non è notarizzata da 
 
 Esegui questi passaggi soltanto se hai scaricato l’app da questa pagina ufficiale e ti fidi della provenienza. [Istruzioni Apple](https://support.apple.com/it-it/102445).
 
-Gli archivi personali non sono inclusi nel pacchetto distribuito. Prima di aggiornare l’app, è consigliabile esportare una copia del proprio catalogo.
-
 ## Verifica del download
 
-Ogni pacchetto è accompagnato dal checksum SHA-256. Per verificarlo, apri Terminale nella cartella che contiene il DMG e il relativo file `.sha256`, quindi esegui:
+Salva il DMG e il file `.sha256` nella stessa cartella. Apri il Terminale in quella cartella ed esegui il comando seguente.
 
-```sh
-shasum -a 256 -c Playback-1.0-161-test.dmg.sha256
-```
+~~~sh
+shasum -a 256 -c Playback-1.0-247-test.dmg.sha256
+~~~
 
 ## Informazioni
 
-Questo repository ospita la presentazione e le versioni scaricabili di Playback. Il codice sorgente dell’app non è pubblicato qui.
+Questo repository ospita la presentazione e le versioni scaricabili di Playback. Il codice sorgente e gli archivi personali non sono inclusi nella distribuzione.
 
 © 2026 Marco Todaro.
